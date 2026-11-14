@@ -1,0 +1,28 @@
+/* Twurn admin: settings page and the "360° spin" box. */
+.twurn-wrap .twurn-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 8px 24px 20px; max-width: 760px; margin-top: 16px; }
+.twurn-wrap .twurn-balance { font-size: 15px; margin: 8px 0 2px; }
+.twurn-wrap .twurn-balance strong { font-size: 36px; line-height: 1; margin-right: 4px; }
+.twurn-wrap .twurn-manual { margin-top: 16px; }
+.twurn-wrap .twurn-manual summary { cursor: pointer; color: #2271b1; }
+.twurn-wrap .twurn-disconnect { margin-top: 16px; padding-top: 12px; border-top: 1px solid #f0f0f1; }
+
+.twurn-box .twurn-notice { margin: 8px 0 12px; }
+.twurn-box .twurn-intro { margin-top: 4px; }
+.twurn-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 12px 0; }
+.twurn-thumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.twurn-thumb { width: 84px; height: 84px; padding: 0; border: 2px solid #dcdcde; border-radius: 6px; background: #fff; cursor: pointer; overflow: hidden; }
+.twurn-thumb img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.twurn-thumb:hover { border-color: #8c8f94; }
+.twurn-thumb.is-picked { border-color: #2271b1; box-shadow: 0 0 0 2px #2271b1; }
+.twurn-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.twurn-working { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; padding: 12px 0; }
+.twurn-working .spinner { float: none; margin: 0 6px 0 0; }
+.twurn-working .description { flex-basis: 100%; margin: 6px 0 0; }
+.twurn-done { display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 20px; align-items: start; padding: 4px 0 8px; }
+.twurn-preview { background: #f6f7f7; border-radius: 8px; padding: 10px; }
+.twurn-preview twurn-spin { display: block; width: 100%; background: #fff; border-radius: 6px; }
+.twurn-status { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-weight: 600; margin-top: 4px; }
+.twurn-dot { width: 10px; height: 10px; border-radius: 50%; background: #dba617; display: inline-block; }
+.twurn-dot.is-on { background: #00a32a; }
+.twurn-buttons .button { margin-right: 6px; }
+@media (max-width: 782px) { .twurn-done, .twurn-pick { grid-template-columns: 1fr; } }

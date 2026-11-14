@@ -1,0 +1,15 @@
+/* Twurn 360° spins on product pages. */
+twurn-spin { display: block; width: 100%; }
+.twurn-slide { position: relative; }
+/* WooCommerce's hover zoom has nothing to zoom on a spin. */
+.twurn-slide .zoomImg { display: none !important; }
+.twurn-below { margin: 16px 0; max-width: 600px; }
+.twurn-shortcode { margin: 16px 0; max-width: 600px; }
+/* A small 360° badge on the spin's thumbnail. */
+.flex-control-thumbs li.twurn-thumb { position: relative; }
+.flex-control-thumbs li.twurn-thumb::after {
+	content: "360°"; position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%);
+	background: rgba(15, 23, 42, .78); color: #fff; font: 700 10px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	padding: 3px 6px; border-radius: 999px; pointer-events: none; letter-spacing: .02em;
+}
+.woocommerce-product-gallery.twurn-on-spin .woocommerce-product-gallery__trigger { display: none; }
