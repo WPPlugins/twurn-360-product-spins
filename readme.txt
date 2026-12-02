@@ -2,9 +2,9 @@
 Contributors: twurn360
 Tags: 360, product spin, 360 product view, product gallery, woocommerce
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.2
+Stable tag: 0.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,6 +82,9 @@ Published spins keep showing while the plugin is active, but you can't make new 
 2. WooCommerce → Twurn spins: your spins left, buying more, and where spins show on product pages.
 
 == Changelog ==
+
+= 0.1.3 =
+* Tested with WordPress 7.2.
 
 = 0.1.2 =
 * The "connect your store" notice can now be dismissed.

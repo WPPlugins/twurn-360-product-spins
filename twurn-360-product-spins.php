@@ -3,7 +3,7 @@
  * Plugin Name:       Twurn – 360° Product Spins for WooCommerce
  * Plugin URI:        https://twurn.com/woocommerce
  * Description:       Turn a product's front and back photos into a 360° spin shoppers can drag, and show it on the product page. No photo shoot, no turntable.
- * Version:           0.1.2
+ * Version:           0.1.3
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TWURN_VERSION', '0.1.2' );
+define( 'TWURN_VERSION', '0.1.3' );
 define( 'TWURN_FILE', __FILE__ );
 define( 'TWURN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'TWURN_URL', plugin_dir_url( __FILE__ ) );
